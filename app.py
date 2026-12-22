@@ -10,8 +10,8 @@ from google.genai import types
 MODEL = "gemini-3.5-flash-lite"
 MIME = {"pdf": "application/pdf", "jpg": "image/jpeg", "jpeg": "image/jpeg", "png": "image/png"}
 
-st.set_page_config(page_title="Читалка документов", page_icon="📄")
-st.title("Читалка документов")
+st.set_page_config(page_title="EASY READER", page_icon="📄")
+st.title("EASY READER")
 
 password = st.text_input("Пароль", type="password")
 if password != st.secrets["APP_PASSWORD"]:
