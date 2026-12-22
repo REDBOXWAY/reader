@@ -40,7 +40,7 @@ def read(client, file, names):
 
 
 files = st.file_uploader("PDF или фото", type=list(MIME), accept_multiple_files=True)
-fields = st.text_input("Что искать (через запятую)", "номер, дата, продукт, марка, производитель")
+fields = "номер, дата, продукт, марка, производитель"
 
 if st.button("Прочитать документы", type="primary"):
     names = list(dict.fromkeys(x.strip() for x in fields.split(",") if x.strip()))
