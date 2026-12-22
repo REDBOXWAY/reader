@@ -58,7 +58,7 @@ if st.button("Прочитать документы", type="primary"):
             row["Ошибка"] = ""
         except Exception as e:
             print(file.name, e)  # подробности видны только вам в логах
-            row["Ошибка"] = "Не удалось прочитать, попробуйте позже"
+            row["Ошибка"] = str(e)[:300]
         rows.append(row)
         bar.progress(i / len(files))
     st.session_state.table = pd.DataFrame(rows)
